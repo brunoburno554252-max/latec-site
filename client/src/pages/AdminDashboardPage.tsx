@@ -9,9 +9,9 @@ export default function AdminDashboardPage() {
       icon: BookOpen, 
       label: "Cursos", 
       value: "12", 
-      gradient: "from-[#3559AC] to-[#2a468a]",
+      gradient: "from-[#7B3FF2] to-[#2a468a]",
       bgGradient: "from-blue-50 to-blue-100/50",
-      iconBg: "bg-[#3559AC]",
+      iconBg: "bg-[#7B3FF2]",
       change: "+2 este mês",
       changePositive: true
     },
@@ -53,8 +53,8 @@ export default function AdminDashboardPage() {
       title: "Gerenciar Cursos",
       description: "Adicionar, editar ou remover cursos do catálogo",
       href: "/admin-la-educacao/cursos",
-      gradient: "from-[#3559AC] to-[#2a468a]",
-      iconBg: "bg-[#3559AC]"
+      gradient: "from-[#7B3FF2] to-[#2a468a]",
+      iconBg: "bg-[#7B3FF2]"
     },
     {
       icon: FileText,
@@ -89,7 +89,7 @@ export default function AdminDashboardPage() {
         <div className="flex items-start justify-between">
           <div>
             <div className="flex items-center gap-3 mb-2">
-              <h1 className="text-4xl font-bold bg-gradient-to-r from-[#da1069] to-[#3559AC] bg-clip-text text-transparent">
+              <h1 className="text-4xl font-bold bg-gradient-to-r from-[#da1069] to-[#7B3FF2] bg-clip-text text-transparent">
                 Dashboard
               </h1>
               <Sparkles className="w-6 h-6 text-pink-500" />
@@ -192,7 +192,7 @@ export default function AdminDashboardPage() {
           <Card className="border-0 shadow-md bg-gradient-to-br from-blue-50 to-blue-100/50">
             <CardContent className="p-6">
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 bg-[#3559AC] rounded-lg flex items-center justify-center">
+                <div className="w-10 h-10 bg-[#7B3FF2] rounded-lg flex items-center justify-center">
                   <BookOpen className="w-5 h-5 text-white" />
                 </div>
                 <h3 className="font-bold text-gray-900">Cursos Populares</h3>

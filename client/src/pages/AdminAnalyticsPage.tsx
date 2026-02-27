@@ -34,7 +34,7 @@ export default function AdminAnalyticsPage() {
       icon: Eye,
       label: "Total de Visualizações",
       value: stats?.totalViews?.toString() || "0",
-      gradient: "from-[#3559AC] to-[#2a468a]",
+      gradient: "from-[#7B3FF2] to-[#2a468a]",
       iconBg: "bg-blue-100",
       iconColor: "text-[#2a468a]"
     },

@@ -48,7 +48,7 @@ export default function DedicatedSupport() {
             <div className="space-y-6 mb-12">
               {supportFeatures.map((feature, index) => (
                 <div key={index} className="flex items-start gap-5 group">
-                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#da1069] to-[#3559AC] flex items-center justify-center shrink-0 shadow-lg shadow-primary/30 group-hover:scale-110 transition-transform duration-300">
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#da1069] to-[#7B3FF2] flex items-center justify-center shrink-0 shadow-lg shadow-primary/30 group-hover:scale-110 transition-transform duration-300">
                     {feature.icon}
                   </div>
                   <div>
@@ -60,7 +60,7 @@ export default function DedicatedSupport() {
             </div>
 
             <Button 
-              className="bg-gradient-to-r from-[#da1069] to-[#3559AC] hover:opacity-90 text-white font-bold px-10 h-16 rounded-full shadow-xl shadow-[#3559AC]/30 transition-all hover:-translate-y-1 w-full sm:w-auto text-lg"
+              className="bg-gradient-to-r from-[#da1069] to-[#7B3FF2] hover:opacity-90 text-white font-bold px-10 h-16 rounded-full shadow-xl shadow-[#7B3FF2]/30 transition-all hover:-translate-y-1 w-full sm:w-auto text-lg"
               onClick={() => window.location.href = '/parceiro'}
             >
               QUERO ESSE SUPORTE

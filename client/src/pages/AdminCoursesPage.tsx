@@ -43,7 +43,7 @@ export default function AdminCoursesPage() {
         <div className="flex justify-between items-start">
           <div>
             <div className="flex items-center gap-3 mb-2">
-              <h1 className="text-4xl font-bold bg-gradient-to-r from-[#da1069] to-[#3559AC] bg-clip-text text-transparent">
+              <h1 className="text-4xl font-bold bg-gradient-to-r from-[#da1069] to-[#7B3FF2] bg-clip-text text-transparent">
                 Gerenciar Cursos
               </h1>
               <GraduationCap className="w-8 h-8 text-pink-500" />
@@ -51,7 +51,7 @@ export default function AdminCoursesPage() {
             <p className="text-gray-600 text-lg">Adicione, edite ou remova cursos do catálogo</p>
           </div>
           <Button 
-            className="gap-2 bg-gradient-to-r from-[#da1069] to-[#3559AC] hover:from-[#c4105e] hover:to-[#2a468a] text-white shadow-lg hover:shadow-xl transition-all duration-300 px-6 py-6 text-base font-semibold" 
+            className="gap-2 bg-gradient-to-r from-[#da1069] to-[#7B3FF2] hover:from-[#c4105e] hover:to-[#2a468a] text-white shadow-lg hover:shadow-xl transition-all duration-300 px-6 py-6 text-base font-semibold" 
             onClick={() => setLocation("/admin-la-educacao/cursos/novo")}
           >
             <Plus className="w-5 h-5" />
@@ -68,7 +68,7 @@ export default function AdminCoursesPage() {
                   <p className="text-sm font-semibold text-gray-600 uppercase tracking-wide mb-1">Total de Cursos</p>
                   <p className="text-3xl font-bold text-gray-900">{courses?.length || 0}</p>
                 </div>
-                <div className="w-14 h-14 bg-[#3559AC] rounded-2xl flex items-center justify-center shadow-lg">
+                <div className="w-14 h-14 bg-[#7B3FF2] rounded-2xl flex items-center justify-center shadow-lg">
                   <BookOpen className="w-7 h-7 text-white" />
                 </div>
               </div>
@@ -125,7 +125,7 @@ export default function AdminCoursesPage() {
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Nenhum curso cadastrado</h3>
                   <p className="text-gray-600 mb-6">Comece adicionando seu primeiro curso ao catálogo</p>
                   <Button 
-                    className="gap-2 bg-gradient-to-r from-[#da1069] to-[#3559AC] hover:from-[#c4105e] hover:to-[#2a468a] text-white" 
+                    className="gap-2 bg-gradient-to-r from-[#da1069] to-[#7B3FF2] hover:from-[#c4105e] hover:to-[#2a468a] text-white" 
                     onClick={() => setLocation("/admin-la-educacao/cursos/novo")}
                   >
                     <Plus className="w-4 h-4" />

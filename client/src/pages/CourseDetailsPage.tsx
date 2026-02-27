@@ -281,7 +281,7 @@ export function CourseDetailsPage() {
                                 <div className={cn(
                                   "w-12 h-12 rounded-xl flex items-center justify-center font-bold text-lg transition-all duration-300 shadow-md",
                                   openPeriod === index 
-                                    ? "bg-gradient-to-br from-[#da1069] to-[#3559AC] text-white rotate-3 scale-110" 
+                                    ? "bg-gradient-to-br from-[#da1069] to-[#7B3FF2] text-white rotate-3 scale-110" 
                                     : "bg-gradient-to-br from-gray-100 to-gray-50 text-gray-500 group-hover/card:from-[#da1069]/10 group-hover/card:to-pink-50 group-hover/card:text-[#da1069]"
                                 )}>
                                   {index + 1}º
@@ -405,7 +405,7 @@ export function CourseDetailsPage() {
 
               <div className="pt-6 border-t border-gray-100">
                 <Link href="/seja-parceiro">
-                  <button className="w-full bg-gradient-to-r from-[#da1069] to-[#3559AC] text-white py-3 px-6 rounded-xl font-bold hover:shadow-lg hover:scale-105 transition-all duration-300">
+                  <button className="w-full bg-gradient-to-r from-[#da1069] to-[#7B3FF2] text-white py-3 px-6 rounded-xl font-bold hover:shadow-lg hover:scale-105 transition-all duration-300">
                     Quero ser Parceiro
                   </button>
                 </Link>

@@ -99,7 +99,7 @@ export default function CoursesPage() {
                     onClick={() => setSelectedCategory(category)}
                     className={`rounded-full px-6 py-2.5 font-bold text-sm transition-all duration-300 ${
                       selectedCategory === category 
-                        ? "bg-gradient-to-r from-[#da1069] to-[#3559AC] hover:from-[#da1069]/90 hover:to-pink-600/90 text-white shadow-lg shadow-[#da1069]/30 scale-105" 
+                        ? "bg-gradient-to-r from-[#da1069] to-[#7B3FF2] hover:from-[#da1069]/90 hover:to-pink-600/90 text-white shadow-lg shadow-[#da1069]/30 scale-105" 
                         : "hover:bg-gray-100 hover:border-[#da1069]/30 hover:text-[#da1069]"
                     }`}
                   >
@@ -137,7 +137,7 @@ export default function CoursesPage() {
                     alt={course.title} 
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
-                  <span className="absolute top-4 right-4 z-20 bg-gradient-to-r from-[#da1069] to-[#3559AC] text-white px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg">
+                  <span className="absolute top-4 right-4 z-20 bg-gradient-to-r from-[#da1069] to-[#7B3FF2] text-white px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg">
                     {course.category}
                   </span>
                   <div className="absolute bottom-4 left-4 z-20 flex items-center gap-2">
@@ -169,7 +169,7 @@ export default function CoursesPage() {
                     </div>
                   </div>
                   <Link href={`/cursos/${course.slug}`}>
-                    <Button className="w-full bg-gradient-to-r from-[#da1069] to-[#3559AC] hover:from-[#da1069]/90 hover:to-pink-600/90 text-white font-bold rounded-xl py-6 text-base shadow-lg shadow-[#da1069]/30 hover:shadow-xl hover:shadow-[#da1069]/40 transition-all duration-300">
+                    <Button className="w-full bg-gradient-to-r from-[#da1069] to-[#7B3FF2] hover:from-[#da1069]/90 hover:to-pink-600/90 text-white font-bold rounded-xl py-6 text-base shadow-lg shadow-[#da1069]/30 hover:shadow-xl hover:shadow-[#da1069]/40 transition-all duration-300">
                       VER DETALHES
                     </Button>
                   </Link>

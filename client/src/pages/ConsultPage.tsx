@@ -39,7 +39,7 @@ export default function ConsultPage() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-[#da1069] to-[#3559AC] py-16 text-white">
+        <section className="bg-gradient-to-r from-[#da1069] to-[#7B3FF2] py-16 text-white">
           <div className="container mx-auto px-4 text-center">
             <div className="inline-flex items-center justify-center w-16 h-16 bg-white/20 rounded-2xl mb-6">
               <Building2 className="w-10 h-10 text-white" />

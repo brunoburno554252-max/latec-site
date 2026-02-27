@@ -21,7 +21,7 @@ export default function AvaModal({ isOpen, onClose }: AvaModalProps) {
     >
       <div className="bg-white rounded-3xl shadow-2xl w-[90%] max-w-2xl mx-4 animate-in zoom-in-95 duration-300">
         {/* Header */}
-        <div className="relative bg-gradient-to-r from-[#da1069] to-[#3559AC] rounded-t-3xl px-8 py-6 text-white">
+        <div className="relative bg-gradient-to-r from-[#da1069] to-[#7B3FF2] rounded-t-3xl px-8 py-6 text-white">
           <button
             onClick={onClose}
             className="absolute top-4 right-4 w-10 h-10 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/30 transition-colors"
@@ -73,7 +73,7 @@ export default function AvaModal({ isOpen, onClose }: AvaModalProps) {
               href="https://lafaculdadesava.simpleacademy.tech/login"
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative overflow-hidden bg-gradient-to-br from-[#3559AC] to-[#2a468a] hover:from-[#2a468a] hover:to-[#3559AC] rounded-2xl p-6 text-white transition-all duration-300 hover:scale-105 hover:shadow-2xl"
+              className="group relative overflow-hidden bg-gradient-to-br from-[#7B3FF2] to-[#2a468a] hover:from-[#2a468a] hover:to-[#7B3FF2] rounded-2xl p-6 text-white transition-all duration-300 hover:scale-105 hover:shadow-2xl"
             >
               <div className="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="relative z-10">

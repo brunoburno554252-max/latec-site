@@ -138,7 +138,7 @@ export default function CourseList() {
 
         <div className="mt-16 text-center">
           <Link href="/cursos">
-            <Button size="lg" className="bg-gradient-to-r from-[#da1069] to-[#3559AC] hover:from-[#c4105e] hover:to-[#2a468a]/90 text-white font-bold px-10 h-14 rounded-full shadow-lg shadow-[#3559AC]/30 transition-all hover:scale-105">
+            <Button size="lg" className="bg-gradient-to-r from-[#da1069] to-[#7B3FF2] hover:from-[#c4105e] hover:to-[#2a468a]/90 text-white font-bold px-10 h-14 rounded-full shadow-lg shadow-[#7B3FF2]/30 transition-all hover:scale-105">
               VER CATÁLOGO COMPLETO
             </Button>
           </Link>
